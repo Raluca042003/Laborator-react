@@ -1,0 +1,129 @@
+body {
+  background: linear-gradient(135deg, #ffe4f0, #fff);
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  color: #a04368;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container,
+.start-screen {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 60px;
+  box-shadow: 0 8px 20px rgba(255, 182, 193, 0.5);
+  animation: fadeIn 1s ease-in-out;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #ff69b4;
+  margin-bottom: 10px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  background-color: #fff0f5;
+  border: 2px solid #ff99cc;
+  border-radius: 15px;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.square:hover {
+  background-color: #ffd6e6;
+  transform: scale(1.05);
+}
+
+.winner {
+  background-color: #ffb6c1;
+  animation: pulse 1s infinite;
+}
+
+.status {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.restart-btn,
+.start-btn {
+  background-color: #ff85b3;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.restart-btn:hover,
+.start-btn:hover {
+  background-color: #ff609d;
+  transform: scale(1.05);
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 80%;
+  border-radius: 10px;
+  border: 1px solid #ffcce0;
+  outline: none;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: space-around;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.timer {
+  font-size: 1.1rem;
+  color: #ff69b4;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 10px #ffb6c1;
+  }
+  50% {
+    box-shadow: 0 0 25px #ff69b4;
+  }
+  100% {
+    box-shadow: 0 0 10px #ffb6c1;
+  }
+}
